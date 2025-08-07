@@ -1,0 +1,21 @@
+.tex{color: coral;
+font-size: 100px;	
+}
+body{background: #07F813;
+}
+.img:hover{filter: blur(5px);
+}
+.hom:hover{filter: grayscale(80%);
+}
+.cachaco:hover{filter: sepia(50%);	
+}
+.loco:hover{filter: saturate(500%);	
+}
+.puma:hover{filter: opacity(.5);
+}
+.con:hover{filter: invert(5.10)
+	
+}
+.max:hover{filter: hue-rotate(500)
+	
+}
